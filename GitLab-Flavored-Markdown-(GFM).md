@@ -97,14 +97,10 @@ spans
 multiple lines,
 
 you can quote that without having to manually prepend `>` to every line!
->
+>>>
 ```
 
-
->  :sparkles: :camel: :boom: If you paste a message from somewhere else
->  > >  > > > 
-
-If you paste a message from somewhere else
+> > > If you paste a message from somewhere else
 
 that
 
@@ -113,10 +109,7 @@ spans
 multiple lines,
 
 you can quote that without having to manually prepend `>` to every line!
-
-
-> > >  
-> > > > 
+> > > 
 
 # Code and Syntax Highlighting
 > If this is not rendered correctly, see https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#code-and-syntax-highlighting
