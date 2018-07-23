@@ -1,4 +1,3 @@
-# Markdown
 # GitLab Flavored Markdown (GFM) 
 >  **Note:** Not all of the GitLab-specific extensions to Markdown that are described in this document currently work on our documentation website.
 >
